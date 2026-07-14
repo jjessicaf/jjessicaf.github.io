@@ -13,7 +13,7 @@ title: Photography
 >
 
     <img 
-        src="/assets/images/gallery/{{ photo.thumbnail }}"
+        src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}"
         alt="{{ photo.title }}"
     >
 
@@ -61,4 +61,8 @@ const photos = {{ site.data.gallery.photos | jsonify }};
 </script>
 
 
-<script src="/assets/js/gallery.js"></script>
+<script>
+const galleryPath = "{{ '/assets/images/gallery/' | relative_url }}";
+</script>
+
+<script src="{{ '/assets/js/gallery.js' | relative_url }}"></script>

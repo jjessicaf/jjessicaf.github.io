@@ -27,7 +27,7 @@ function updateLightbox() {
 
 
     document.getElementById("lightbox-image").src =
-        "/assets/images/gallery/" + photo.image;
+        galleryPath + photo.image;
 
 
     document.getElementById("lightbox-title").innerHTML =
