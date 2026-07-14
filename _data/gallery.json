@@ -1,0 +1,60 @@
+{
+  "photos": [
+    {
+      "thumbnail": "hill2.jpg",
+      "image": "hill2.jpg",
+      "title": "",
+      "description": ""
+    },
+    {
+      "thumbnail": "clothes.jpg",
+      "image": "clothes.jpg",
+      "title": "",
+      "description": ""
+    },
+    {
+      "thumbnail": "hill1.jpg",
+      "image": "hill1.jpg",
+      "title": "",
+      "description": ""
+    },
+    {
+      "thumbnail": "beach1.jpg",
+      "image": "beach1.jpg",
+      "orientation": "superwide",
+      "title": "Beach Sunset",
+      "description": "A sunset at the California coast."
+    },
+    {
+      "thumbnail": "trail1.jpg",
+      "image": "trail1.jpg",
+      "title": "",
+      "description": ""
+    },
+    {
+      "thumbnail": "beach2.jpg",
+      "image": "beach2.jpg",
+      "orientation": "landscape",
+      "title": "",
+      "description": ""
+    },
+    {
+      "thumbnail": "hill3.jpg",
+      "image": "hill3.jpg",
+      "title": "",
+      "description": ""
+    },
+    {
+      "thumbnail": "hill4.jpg",
+      "image": "hill4.jpg",
+      "title": "",
+      "description": ""
+    },
+    {
+      "thumbnail": "trail2.jpg",
+      "image": "trail2.jpg",
+      "title": "",
+      "description": ""
+    }
+  ]
+}

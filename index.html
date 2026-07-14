@@ -1,0 +1,64 @@
+---
+layout: default
+title: Photography
+---
+
+<div class="gallery">
+
+{% for photo in site.data.gallery.photos %}
+
+<div 
+    class="gallery-item {{ photo.orientation }}"
+    onclick="openLightbox({{ forloop.index0 }})"
+>
+
+    <img 
+        src="/assets/images/gallery/{{ photo.thumbnail }}"
+        alt="{{ photo.title }}"
+    >
+
+</div>
+
+{% endfor %}
+
+</div>
+
+
+<div id="lightbox" class="lightbox">
+
+    <span class="close" onclick="closeLightbox()">
+        &times;
+    </span>
+
+
+    <span class="prev" onclick="previousImage()">
+        &#10094;
+    </span>
+
+
+    <div class="lightbox-content">
+
+        <img id="lightbox-image">
+
+        <h2 id="lightbox-title"></h2>
+
+        <p id="lightbox-description"></p>
+
+    </div>
+
+
+    <span class="next" onclick="nextImage()">
+        &#10095;
+    </span>
+
+</div>
+
+
+<script>
+
+const photos = {{ site.data.gallery.photos | jsonify }};
+
+</script>
+
+
+<script src="/assets/js/gallery.js"></script>
