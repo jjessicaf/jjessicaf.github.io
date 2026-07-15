@@ -56,6 +56,10 @@ main {
     grid-column:span 3;
 }
 
+.gallery-item img:hover {
+    filter: brightness(75%);
+}
+
 
 .gallery-item img {
     width:100%;
@@ -68,6 +72,10 @@ main {
         columns:2;
     }
 
+    .gallery-item.superwide {
+        grid-column: span 2;
+    }
+
 }
 
 
@@ -75,6 +83,14 @@ main {
 
     .gallery {
         columns:1;
+    }
+
+    .gallery-item.superwide {
+        grid-column: span 1;
+    }
+
+    .gallery-item.landscape {
+        grid-column:span 1;
     }
 
 }
