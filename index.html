@@ -3,24 +3,41 @@ layout: default
 title: Photography
 ---
 
-<div class="gallery">
+<header class="gallery-heading">
+  <div>
+    <p class="eyebrow">Selected photographs</p>
+    <h1>Portraits / Fashion</h1>
+  </div>
+</header>
 
-{% for photo in site.data.gallery.photos %}
+{% assign left_photos = site.data.gallery.photos | where_exp: "photo", "photo.gallery_column == 'left'" %}
+{% assign middle_photos = site.data.gallery.photos | where_exp: "photo", "photo.gallery_column == 'middle'" %}
+{% assign right_photos = site.data.gallery.photos | where_exp: "photo", "photo.gallery_column == 'right'" %}
 
-<div 
-    class="gallery-item {{ photo.orientation }}"
-    onclick="openLightbox({{ forloop.index0 }})"
->
+<div class="gallery gallery-columns">
+  <div class="gallery-column gallery-column-left">
+    {% for photo in left_photos %}
+    <div class="gallery-item {{ photo.orientation }}" onclick="openLightbox({{ photo.gallery_index }})">
+      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+    </div>
+    {% endfor %}
+  </div>
 
-    <img 
-        src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}"
-        alt="{{ photo.title }}"
-    >
+  <div class="gallery-column gallery-column-middle">
+    {% for photo in middle_photos %}
+    <div class="gallery-item {{ photo.orientation }}" onclick="openLightbox({{ photo.gallery_index }})">
+      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+    </div>
+    {% endfor %}
+  </div>
 
-</div>
-
-{% endfor %}
-
+  <div class="gallery-column gallery-column-right">
+    {% for photo in right_photos %}
+    <div class="gallery-item {{ photo.orientation }}" onclick="openLightbox({{ photo.gallery_index }})">
+      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+    </div>
+    {% endfor %}
+  </div>
 </div>
 
 

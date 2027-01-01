@@ -1,10 +1,186 @@
 {
   "photos": [
     {
-      "thumbnail": "hill2.jpg",
-      "image": "hill2.jpg",
-      "title": "",
-      "description": ""
+      "thumbnail": "13-IMG_3142.jpg",
+      "image": "13-IMG_3142.jpg",
+      "orientation": "landscape",
+      "title": "13-IMG_3142",
+      "description": "Switzerland 2026"
+    },
+    {
+      "thumbnail": "12-IMG_3885.jpg",
+      "image": "12-IMG_3885.jpg",
+      "title": "12-IMG_3885",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "2-IMG_8340.jpg",
+      "image": "2-IMG_8340.jpg",
+      "orientation": "landscape",
+      "title": "2-IMG_8340",
+      "description": "Huangshan 2026"
+    },
+    {
+      "thumbnail": "4-IMG_2740.jpg",
+      "image": "4-IMG_2740.jpg",
+      "title": "4-IMG_2740",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "8-IMG_3132.jpg",
+      "image": "8-IMG_3132.jpg",
+      "orientation": "landscape",
+      "title": "8-IMG_3132",
+      "description": "Switzerland 2026"
+    },
+    {
+      "thumbnail": "0.jpg",
+      "image": "0.jpg",
+      "title": "0",
+      "description": "",
+      "orientation": "portrait"
+    },
+    {
+      "thumbnail": "20-IMG_3235.jpg",
+      "image": "20-IMG_3235.jpg",
+      "orientation": "landscape",
+      "title": "20-IMG_3235",
+      "description": "Switzerland 2026"
+    },
+    {
+      "thumbnail": "7-IMG_3873.jpg",
+      "image": "7-IMG_3873.jpg",
+      "title": "7-IMG_3873",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "4-IMG_8333.jpg",
+      "image": "4-IMG_8333.jpg",
+      "orientation": "landscape",
+      "title": "4-IMG_8333",
+      "description": "Huangshan 2026"
+    },
+    {
+      "thumbnail": "5-IMG_2804.jpg",
+      "image": "5-IMG_2804.jpg",
+      "title": "5-IMG_2804",
+      "description": "",
+      "orientation": "portrait"
+    },
+    {
+      "thumbnail": "6-IMG_3124.jpg",
+      "image": "6-IMG_3124.jpg",
+      "orientation": "landscape",
+      "title": "6-IMG_3124",
+      "description": "Switzerland 2026"
+    },
+    {
+      "thumbnail": "2-IMG_3287.jpg",
+      "image": "2-IMG_3287.jpg",
+      "title": "2-IMG_3287",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "8-IMG_8303.jpg",
+      "image": "8-IMG_8303.jpg",
+      "orientation": "landscape",
+      "title": "8-IMG_8303",
+      "description": "Huangshan 2026"
+    },
+    {
+      "thumbnail": "19-IMG_2667.jpg",
+      "image": "19-IMG_2667.jpg",
+      "title": "19-IMG_2667",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "12-IMG_3138.jpg",
+      "image": "12-IMG_3138.jpg",
+      "orientation": "landscape",
+      "title": "12-IMG_3138",
+      "description": "Switzerland 2026"
+    },
+    {
+      "thumbnail": "12-IMG_2498.jpg",
+      "image": "12-IMG_2498.jpg",
+      "title": "12-IMG_2498",
+      "description": "",
+      "orientation": "portrait"
+    },
+    {
+      "thumbnail": "10-IMG_8289.jpg",
+      "image": "10-IMG_8289.jpg",
+      "orientation": "landscape",
+      "title": "10-IMG_8289",
+      "description": "Huangshan 2026"
+    },
+    {
+      "thumbnail": "25-IMG_2695.jpg",
+      "image": "25-IMG_2695.jpg",
+      "title": "25-IMG_2695",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "9-IMG_3135.jpg",
+      "image": "9-IMG_3135.jpg",
+      "orientation": "landscape",
+      "title": "9-IMG_3135",
+      "description": "Switzerland 2026"
+    },
+    {
+      "thumbnail": "10-IMG_3880.jpg",
+      "image": "10-IMG_3880.jpg",
+      "title": "10-IMG_3880",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "11-IMG_8279.jpg",
+      "image": "11-IMG_8279.jpg",
+      "orientation": "landscape",
+      "title": "11-IMG_8279",
+      "description": "Huangshan 2026"
+    },
+    {
+      "thumbnail": "6-IMG_2252.jpg",
+      "image": "6-IMG_2252.jpg",
+      "title": "6-IMG_2252",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "8-IMG_3875.jpg",
+      "image": "8-IMG_3875.jpg",
+      "title": "8-IMG_3875",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "51-IMG_1995.jpg",
+      "image": "51-IMG_1995.jpg",
+      "title": "51-IMG_1995",
+      "description": "",
+      "orientation": "portrait"
+    },
+    {
+      "thumbnail": "6.jpg",
+      "image": "6.jpg",
+      "title": "6",
+      "description": "",
+      "orientation": "landscape"
+    },
+    {
+      "thumbnail": "2-IMG_2717.jpg",
+      "image": "2-IMG_2717.jpg",
+      "title": "2-IMG_2717",
+      "description": "",
+      "orientation": "landscape"
     }
   ]
 }
