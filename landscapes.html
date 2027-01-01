@@ -1,11 +1,20 @@
 ---
 layout: default
 title: Landscapes
+permalink: /landscapes/
 ---
 
-<div class="gallery">
+<header class="gallery-heading">
+  <div>
+    <p class="eyebrow">Selected photographs</p>
+    <h1>Street / Landscape</h1>
+  </div>
+  <span class="gallery-meta">California · 2026</span>
+</header>
 
-{% for photo in site.data.gallery.photos %}
+<div class="gallery gallery-masonry">
+
+{% for photo in site.data.landscapes.photos %}
 
 <div 
     class="gallery-item {{ photo.orientation }}"
@@ -13,7 +22,7 @@ title: Landscapes
 >
 
     <img 
-        src="/assets/images/landscapes/{{ photo.thumbnail }}"
+        src="{{ '/assets/images/landscapes/' | append: photo.thumbnail | relative_url }}"
         alt="{{ photo.title }}"
     >
 
@@ -61,4 +70,8 @@ const photos = {{ site.data.landscapes.photos | jsonify }};
 </script>
 
 
-<script src="/assets/js/gallery.js"></script>
+<script>
+const galleryPath = "{{ '/assets/images/landscapes/' | relative_url }}";
+</script>
+
+<script src="{{ '/assets/js/gallery.js' | relative_url }}"></script>

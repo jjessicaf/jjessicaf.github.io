@@ -1,19 +1,29 @@
-<nav>
+<aside class="sidebar" id="site-sidebar" aria-label="Sidebar navigation">
+  <div>
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Jessica Fu — Photography">Jessica Fu</a>
+    <p class="brand-note">Photography</p>
+    <section class="nav-section">
+      <p class="nav-label">Portfolio</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}><span class="nav-mark" aria-hidden="true">01</span><span class="nav-text">Portrait / Fashion</span></a>
+        <a href="{{ '/landscapes/' | relative_url }}"{% if page.url == '/landscapes/' %} aria-current="page"{% endif %}><span class="nav-mark" aria-hidden="true">02</span><span class="nav-text">Street / Landscape</span></a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}><span class="nav-mark" aria-hidden="true">03</span><span class="nav-text">About / Contact</span></a>
+      </nav>
+    </section>
+  </div>
+  <div class="sidebar-bottom">
+    <a class="social-link" href="https://instagram.com/_pbogii" target="_blank" rel="noreferrer">Instagram ↗</a>
+    <button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true">
+      <span class="toggle-glyph" aria-hidden="true">←</span><span class="toggle-text">Collapse navigation</span>
+    </button>
+  </div>
+</aside>
 
-<div class="nav-top">
+<button class="menu-backdrop" type="button" aria-label="Close navigation"></button>
 
-<h1>
-<a href="/">Jessica Fu</a>
-</h1>
-
-<a href="/">Photography</a>
-
-<a href="/about/">About / Contact</a>
-
-<a href="https://instagram.com/_pbogii" target="_blank" >
-<img src="{{ '/assets/images/instagram.avif' | relative_url }}" width="50px">
-</a>
-
-</div>
-
-</nav>
+<header class="mobile-bar">
+  <a class="mobile-brand" href="{{ '/' | relative_url }}">Jessica Fu</a>
+  <button class="mobile-menu" type="button" aria-controls="site-sidebar" aria-expanded="false">
+    <span class="menu-lines" aria-hidden="true"><i></i><i></i></span><span>Menu</span>
+  </button>
+</header>
