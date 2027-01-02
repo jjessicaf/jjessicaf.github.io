@@ -1,0 +1,10 @@
+{% if include.photo.gallery_index == 0 %}
+{% assign image_loading = "eager" %}
+{% else %}
+{% assign image_loading = "lazy" %}
+{% endif %}
+{% if include.category == "Fashion" %}
+<img src="{{ '/assets/images/gallery/' | append: include.photo.thumbnail | relative_url }}" alt="Fashion photograph from {{ include.photo.title }}" loading="{{ image_loading }}" decoding="async">
+{% else %}
+<img src="{{ '/assets/images/gallery/' | append: include.photo.thumbnail | relative_url }}" alt="Portrait of {{ include.photo.title }} — {{ include.photo.description }}" loading="{{ image_loading }}" decoding="async">
+{% endif %}

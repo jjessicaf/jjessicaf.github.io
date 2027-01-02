@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Photography
+description: Portrait and fashion photography in the San Francisco Bay Area for individuals, couples, creatives, and agencies. Available for travel.
 ---
 
 <header class="gallery-heading">
@@ -8,6 +9,7 @@ title: Photography
     <p class="eyebrow">Selected photographs</p>
     <h1>Portraits</h1>
   </div>
+  <p class="hero-intro">SF Bay Area portrait and fashion photography<br>for individuals, couples, creatives, and agencies.</p>
 </header>
 
 {% assign left_photos = site.data.gallery.photos | where_exp: "photo", "photo.gallery_column == 'left'" %}
@@ -18,56 +20,35 @@ title: Photography
   <div class="gallery-column gallery-column-left">
     {% for photo in left_photos %}
     <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
-      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+      {% include gallery-image.html photo=photo category="Portrait" %}
     </div>
     {% endfor %}
   </div>
-
   <div class="gallery-column gallery-column-middle">
     {% for photo in middle_photos %}
     <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
-      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+      {% include gallery-image.html photo=photo category="Portrait" %}
     </div>
     {% endfor %}
   </div>
-
   <div class="gallery-column gallery-column-right">
     {% for photo in right_photos %}
     <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
-      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+      {% include gallery-image.html photo=photo category="Portrait" %}
     </div>
     {% endfor %}
   </div>
 </div>
 
-
 <div id="lightbox" class="lightbox">
-
-    <span class="close" onclick="closeLightbox()">
-        &times;
-    </span>
-
-
-    <span class="prev" onclick="previousImage()">
-        &#10094;
-    </span>
-
-
-    <div class="lightbox-content">
-
-        <img id="lightbox-image">
-
-        <h2 id="lightbox-title"></h2>
-
-        <p id="lightbox-description"></p>
-
-    </div>
-
-
-    <span class="next" onclick="nextImage()">
-        &#10095;
-    </span>
-
+  <button class="close" type="button" aria-label="Close image" onclick="closeLightbox()">&times;</button>
+  <button class="prev" type="button" aria-label="Previous image" onclick="previousImage()">&#10094;</button>
+  <div class="lightbox-content">
+    <img id="lightbox-image" alt="Selected portrait">
+    <h2 id="lightbox-title"></h2>
+    <p id="lightbox-description"></p>
+  </div>
+  <button class="next" type="button" aria-label="Next image" onclick="nextImage()">&#10095;</button>
 </div>
 
 

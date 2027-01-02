@@ -1,8 +1,8 @@
 let currentIndex = 0;
 
-const gallery = document.querySelector(".gallery-columns");
+const galleries = document.querySelectorAll(".gallery-columns");
 
-if (gallery) {
+galleries.forEach((gallery) => {
     const galleryItems = Array.from(gallery.querySelectorAll(".gallery-item"))
         .sort((first, second) =>
             Number(first.dataset.galleryIndex) - Number(second.dataset.galleryIndex)
@@ -90,7 +90,7 @@ if (gallery) {
     }
     window.addEventListener("resize", () => scheduleGalleryBalance());
     balanceGallery();
-}
+});
 
 
 function openLightbox(index) {
@@ -117,9 +117,10 @@ function updateLightbox() {
 
     const photo = photos[currentIndex];
 
-
-    document.getElementById("lightbox-image").src =
-        galleryPath + photo.image;
+    const image = document.getElementById("lightbox-image");
+    image.src = galleryPath + photo.image;
+    const thumbnail = document.querySelector(`[data-gallery-index="${currentIndex}"] img`);
+    image.alt = thumbnail ? thumbnail.alt : `${photo.title} — ${photo.description || "photograph"}`;
 
 
     document.getElementById("lightbox-title").innerHTML =
@@ -211,3 +212,20 @@ function(event) {
     }
 
 });
+
+let touchStartX = 0;
+const lightbox = document.getElementById("lightbox");
+
+lightbox.addEventListener("touchstart", (event) => {
+    touchStartX = event.changedTouches[0].screenX;
+}, { passive: true });
+
+lightbox.addEventListener("touchend", (event) => {
+    const swipeDistance = event.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(swipeDistance) < 50 || !lightbox.classList.contains("show")) {
+        return;
+    }
+
+    if (swipeDistance < 0) nextImage();
+    else previousImage();
+}, { passive: true });

@@ -3,7 +3,13 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% if page.title %}{{ page.title }} — {% endif %}Jessica Fu</title>
+    <title>{% if page.url == '/fashion/' %}Fashion Photography{% elsif page.url == '/about/' %}Contact{% else %}Portrait Photography{% endif %} — Jessica Fu | SF Bay Area</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta property="og:title" content="{% if page.url == '/fashion/' %}Fashion Photography{% elsif page.url == '/about/' %}Contact{% else %}Portrait Photography{% endif %} — Jessica Fu">
+    <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+    <meta property="og:image" content="{{ site.url }}{{ '/assets/images/gallery/alcatraz/1.png' | relative_url }}">
+    <meta property="og:url" content="{{ site.url }}{{ page.url | relative_url }}">
+    <meta property="og:type" content="website">
 
     <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
 </head>
