@@ -3,24 +3,24 @@
     {
       "thumbnail": "alcatraz/1.png",
       "image": "alcatraz/1.png",
-      "title": "",
-      "description": "",
+      "title": "Janiera",
+      "description": "Client shoot 2026",
       "gallery_index": 0,
       "gallery_column": "left"
     },
     {
       "thumbnail": "alcatraz/2.png",
       "image": "alcatraz/2.png",
-      "title": "",
-      "description": "",
+      "title": "Janiera",
+      "description": "Client shoot 2026",
       "gallery_index": 1,
       "gallery_column": "middle"
     },
     {
-      "thumbnail": "hill2.jpg",
-      "image": "hill2.jpg",
-      "title": "",
-      "description": "",
+      "thumbnail": "william/hill2.jpg",
+      "image": "william/hill2.jpg",
+      "title": "William",
+      "description": "Portrait 2026",
       "gallery_index": 2,
       "gallery_column": "right"
     },
@@ -28,7 +28,7 @@
       "thumbnail": "caitlin-julien/11-17-IMG_8518.jpg",
       "image": "caitlin-julien/11-17-IMG_8518.jpg",
       "title": "Caitlin + Julien",
-      "description": "",
+      "description": "Client shoot 2026",
       "gallery_index": 3,
       "gallery_column": "left"
     },
@@ -36,7 +36,7 @@
       "thumbnail": "caitlin-julien/12-IMG_8504.jpg",
       "image": "caitlin-julien/12-IMG_8504.jpg",
       "title": "Caitlin + Julien",
-      "description": "",
+      "description": "Client shoot 2026",
       "gallery_index": 4,
       "gallery_column": "middle"
     },
@@ -44,7 +44,7 @@
       "thumbnail": "caitlin-julien/15-IMG_8582.jpg",
       "image": "caitlin-julien/15-IMG_8582.jpg",
       "title": "Caitlin + Julien",
-      "description": "",
+      "description": "Client shoot 2026",
       "gallery_index": 5,
       "gallery_column": "right"
     },
@@ -52,7 +52,7 @@
       "thumbnail": "grace/3-IMG_3778.jpg",
       "image": "grace/3-IMG_3778.jpg",
       "title": "Grace",
-      "description": "",
+      "description": "Test shoot 2026",
       "gallery_index": 6,
       "gallery_column": "left"
     },
@@ -60,7 +60,7 @@
       "thumbnail": "grace/4-IMG_3856.jpg",
       "image": "grace/4-IMG_3856.jpg",
       "title": "Grace",
-      "description": "",
+      "description": "Test shoot 2026",
       "gallery_index": 7,
       "gallery_column": "middle"
     },
@@ -68,23 +68,23 @@
       "thumbnail": "grace/1-IMG_3628.jpg",
       "image": "grace/1-IMG_3628.jpg",
       "title": "Grace",
-      "description": "",
+      "description": "Test shoot 2026",
       "gallery_index": 8,
       "gallery_column": "right"
     },
     {
-      "thumbnail": "trail2.jpg",
-      "image": "trail2.jpg",
-      "title": "",
-      "description": "",
+      "thumbnail": "izzy/trail2.jpg",
+      "image": "izzy/trail2.jpg",
+      "title": "Isabelle",
+      "description": "Portrait 2026",
       "gallery_index": 9,
       "gallery_column": "left"
     },
     {
-      "thumbnail": "trail1.jpg",
-      "image": "trail1.jpg",
-      "title": "",
-      "description": "",
+      "thumbnail": "izzy/trail1.jpg",
+      "image": "izzy/trail1.jpg",
+      "title": "Isabelle",
+      "description": "Portrait 2026",
       "gallery_index": 10,
       "gallery_column": "middle"
     },
@@ -92,7 +92,7 @@
       "thumbnail": "caitlin-julien/01-1-IMG_8956.jpg",
       "image": "caitlin-julien/01-1-IMG_8956.jpg",
       "title": "Caitlin + Julien",
-      "description": "",
+      "description": "Creative shoot 2026",
       "gallery_index": 11,
       "gallery_column": "right"
     },
@@ -100,7 +100,7 @@
       "thumbnail": "caitlin-julien/04-19---IMG_8472.jpg",
       "image": "caitlin-julien/04-19---IMG_8472.jpg",
       "title": "Caitlin + Julien",
-      "description": "",
+      "description": "Creative shoot 2026",
       "gallery_index": 12,
       "gallery_column": "left"
     }
