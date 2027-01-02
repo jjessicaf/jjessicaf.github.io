@@ -6,7 +6,7 @@ title: Photography
 <header class="gallery-heading">
   <div>
     <p class="eyebrow">Selected photographs</p>
-    <h1>Portraits / Fashion</h1>
+    <h1>Portraits / Creative</h1>
   </div>
 </header>
 
@@ -17,7 +17,7 @@ title: Photography
 <div class="gallery gallery-columns">
   <div class="gallery-column gallery-column-left">
     {% for photo in left_photos %}
-    <div class="gallery-item {{ photo.orientation }}" onclick="openLightbox({{ photo.gallery_index }})">
+    <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
       <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
     </div>
     {% endfor %}
@@ -25,7 +25,7 @@ title: Photography
 
   <div class="gallery-column gallery-column-middle">
     {% for photo in middle_photos %}
-    <div class="gallery-item {{ photo.orientation }}" onclick="openLightbox({{ photo.gallery_index }})">
+    <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
       <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
     </div>
     {% endfor %}
@@ -33,7 +33,7 @@ title: Photography
 
   <div class="gallery-column gallery-column-right">
     {% for photo in right_photos %}
-    <div class="gallery-item {{ photo.orientation }}" onclick="openLightbox({{ photo.gallery_index }})">
+    <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
       <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
     </div>
     {% endfor %}
