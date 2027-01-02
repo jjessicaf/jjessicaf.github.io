@@ -1,0 +1,59 @@
+---
+layout: default
+title: Fashion
+permalink: /fashion/
+---
+
+<header class="gallery-heading">
+  <div>
+    <p class="eyebrow">Selected photographs</p>
+    <h1>Fashion</h1>
+  </div>
+</header>
+
+{% assign left_photos = site.data.fashion.photos | where_exp: "photo", "photo.gallery_column == 'left'" %}
+{% assign middle_photos = site.data.fashion.photos | where_exp: "photo", "photo.gallery_column == 'middle'" %}
+{% assign right_photos = site.data.fashion.photos | where_exp: "photo", "photo.gallery_column == 'right'" %}
+
+<div class="gallery gallery-columns">
+  <div class="gallery-column gallery-column-left">
+    {% for photo in left_photos %}
+    <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
+      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="gallery-column gallery-column-middle">
+    {% for photo in middle_photos %}
+    <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
+      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="gallery-column gallery-column-right">
+    {% for photo in right_photos %}
+    <div class="gallery-item {{ photo.orientation }}" data-gallery-index="{{ photo.gallery_index }}" onclick="openLightbox({{ photo.gallery_index }})">
+      <img src="{{ '/assets/images/gallery/' | append: photo.thumbnail | relative_url }}" alt="{{ photo.title }}">
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div id="lightbox" class="lightbox">
+  <span class="close" onclick="closeLightbox()">&times;</span>
+  <span class="prev" onclick="previousImage()">&#10094;</span>
+  <div class="lightbox-content">
+    <img id="lightbox-image">
+    <h2 id="lightbox-title"></h2>
+    <p id="lightbox-description"></p>
+  </div>
+  <span class="next" onclick="nextImage()">&#10095;</span>
+</div>
+
+<script>
+const photos = {{ site.data.fashion.photos | jsonify }};
+const galleryPath = "{{ '/assets/images/gallery/' | relative_url }}";
+</script>
+<script src="{{ '/assets/js/gallery.js' | relative_url }}"></script>

@@ -153,11 +153,11 @@ button { font: inherit; color: inherit; }
 }
 .gallery:not(.gallery-columns):not(.gallery-masonry) .gallery-item { margin: 0; }
 .gallery-columns {
- display: grid;
- grid-template-columns: repeat(3, minmax(0, 1fr));
- align-items: start;
- gap: 17px;
- columns: auto;
+  --gallery-column-count: 3;
+  display: grid;
+  grid-template-columns: repeat(var(--gallery-column-count), minmax(0, 1fr));
+  align-items: start;
+  gap: 17px;
 }
 .gallery-column {
  display: grid;
@@ -321,7 +321,7 @@ body.nav-collapsed .sidebar-toggle { justify-content: center; margin-top: 0; }
   .gallery { padding-top: 14px; }
   .gallery-masonry { columns: 2; column-gap: 9px; }
   .gallery-columns {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    --gallery-column-count: 2;
     gap: 9px;
   }
   .gallery-column { gap: 9px; }
